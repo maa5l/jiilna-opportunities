@@ -1,6 +1,6 @@
 {
-  "updated_at": "2026-12-05",
-  "count": 34,
+  "updated_at": "2026-12-06",
+  "count": 35,
   "items": [
     {
       "id": "coop-16",
@@ -20,14 +20,14 @@
       "eligibility_en": "Saudi national, co-op is a graduation requirement, full-time 5 days x 8 hours for 4–6 months",
       "start_date": null,
       "deadline": "2026-12-06",
-      "days_left": 1,
+      "days_left": 0,
       "apply_url": "https://itawteen.com/25830/",
       "contact_email": null,
       "source_url": "https://itawteen.com/25830/",
       "notes": "ينتهي غدًا 6 ديسمبر؛ المصدر موقع تجميع ويحيل إلى رابط مختصر",
       "notes_en": "Closes tomorrow, 6 Dec; aggregator source that points to a shortened application link",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-26",
@@ -47,14 +47,14 @@
       "eligibility_en": "Students above the age of majority in their country; all countries with standard exceptions",
       "start_date": "2026-12-01",
       "deadline": "2026-12-07",
-      "days_left": 2,
+      "days_left": 1,
       "apply_url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "contact_email": null,
       "source_url": "https://zyrelyx-global-ai-hackathon.devpost.com/",
       "notes": "ينتهي 7 ديسمبر 10:30 صباحًا بتوقيت الهند (8:00 صباحًا بالرياض)",
       "notes_en": "Closes 7 Dec 10:30 IST (08:00 Riyadh)",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-27",
@@ -74,14 +74,14 @@
       "eligibility_en": "Above the age of majority; the page says students only but also welcomes independent builders",
       "start_date": "2026-11-07",
       "deadline": "2026-12-07",
-      "days_left": 2,
+      "days_left": 1,
       "apply_url": "https://slayy-hacks.devpost.com/",
       "contact_email": null,
       "source_url": "https://slayy-hacks.devpost.com/",
       "notes": "تضارب في الموعد: 7 ديسمبر في قسم التواريخ و25 ديسمبر في أعلى الصفحة؛ اعتمدنا الأقرب",
       "notes_en": "Conflicting deadlines: 7 Dec in Important Dates, 25 Dec in the header; the earlier is used",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-02",
@@ -101,14 +101,14 @@
       "eligibility_en": "Students expected to graduate in 2026–2027, multiple majors",
       "start_date": "2026-12-02",
       "deadline": "2026-12-09",
-      "days_left": 4,
+      "days_left": 3,
       "apply_url": "https://tm.com.sa/19626",
       "contact_email": null,
       "source_url": "https://tm.com.sa/19626",
       "notes": "ينتهي قريبًا (5 أيام)",
       "notes_en": "Closing soon (5 days)",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-23",
@@ -128,14 +128,14 @@
       "eligibility_en": "Free, Arabic-language, teams of 3–5; participation requires organiser approval",
       "start_date": "2026-12-10",
       "deadline": "2026-12-11",
-      "days_left": 6,
+      "days_left": 5,
       "apply_url": "https://riyadhtechweek.com/events/jada-hackathon-qualifiers-qassim-2026",
       "contact_email": null,
       "source_url": "https://riyadhtechweek.com/events/jada-hackathon-qualifiers-qassim-2026",
       "notes": "موعد التسجيل المذكور هو ثاني أيام الفعالية؛ صفحة المنظم المشار إليها: hack.stage-sys.com/en/hackathons/jada-hackathon-qualifiers-qassim (لم تُفتح)",
       "notes_en": "The stated registration deadline is the second event day; organiser page cited: hack.stage-sys.com/en/hackathons/jada-hackathon-qualifiers-qassim (not opened)",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-25",
@@ -155,14 +155,14 @@
       "eligibility_en": "Saudi citizens and residents at schools in the Kingdom, grade 6 to 2nd year of secondary; 100 SAR fee",
       "start_date": "2027-01-23",
       "deadline": "2026-12-12",
-      "days_left": 7,
+      "days_left": 6,
       "apply_url": "https://academy.kaust.edu.sa/ar/program/%D9%85%D8%A7-%D9%82%D8%A8%D9%84-%D8%A7%D9%84%D8%AC%D8%A7%D9%85%D8%B9%D8%A9/kaust-mathematics-competition/",
       "contact_email": null,
       "source_url": "https://nedaelwatan.com/saudi/16387-kaust-mathematics-competition-registration",
       "notes": "مسابقة أكاديمية وليست هاكاثونًا تقنيًا؛ النهائيات 2–4 أبريل 2027",
       "notes_en": "An academic competition rather than a tech hackathon; finals 2–4 April 2027",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-15",
@@ -182,14 +182,14 @@
       "eligibility_en": "Saudi national, GPA of at least 3/5 or 2/4, co-op is a graduation requirement; university letter, transcript and CV",
       "start_date": "2026-12-01",
       "deadline": "2026-12-14",
-      "days_left": 9,
+      "days_left": 8,
       "apply_url": "https://www.swa.gov.sa/ar/services/request-service/request-coop-training-program",
       "contact_email": null,
       "source_url": "https://isaudinews.com/6534/",
       "notes": "رابط التقديم الرسمي مذكور في المصدر ولم يُفتح للتحقق؛ شروط المعدل من itawteen.com/26256؛ المدن غير محددة",
       "notes_en": "Official application link is quoted by the source but was not opened; GPA conditions come from itawteen.com/26256; cities not stated",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-12",
@@ -209,14 +209,14 @@
       "eligibility_en": "Open worldwide, free, via Devpost",
       "start_date": "2026-11-02",
       "deadline": "2026-12-15",
-      "days_left": 10,
+      "days_left": 9,
       "apply_url": "https://qnx.devpost.com/",
       "contact_email": null,
       "source_url": "https://qnx.devpost.com/",
       "notes": "جوائز نقدية 50,000$؛ نظام QNX 8.0",
       "notes_en": "$50,000 prize pool; QNX 8.0 OS",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-14",
@@ -236,14 +236,14 @@
       "eligibility_en": "Students, researchers, doctors and entrepreneurs; check eligibility for non-Egyptians",
       "start_date": null,
       "deadline": "2026-12-15",
-      "days_left": 10,
+      "days_left": 9,
       "apply_url": "https://almalnews.com/2151137/5-%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%B5%D8%AD%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D9%8A%D9%86-%D9%81%D9%8A-%D9%87%D8%A7%D9%83%D8%A7%D8%AB%D9%88%D9%86/",
       "contact_email": null,
       "source_url": "https://almalnews.com/2151137/5-%D8%AA%D8%AD%D8%AF%D9%8A%D8%A7%D8%AA-%D8%B5%D8%AD%D9%8A%D8%A9-%D8%A3%D9%85%D8%A7%D9%85-%D8%A7%D9%84%D9%85%D8%B4%D8%A7%D8%B1%D9%83%D9%8A%D9%86-%D9%81%D9%8A-%D9%87%D8%A7%D9%83%D8%A7%D8%AB%D9%88%D9%86/",
       "notes": "المرحلة الختامية 14–15 يناير 2027 ضمن New Horizon Conference",
       "notes_en": "Final stage 14–15 Jan 2027 at New Horizon Conference",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-19",
@@ -263,14 +263,14 @@
       "eligibility_en": "Saudi bachelor students, GPA of at least 3.75/5 or 2.8/4, transcript and letter from the educational institution",
       "start_date": "2026-11-29",
       "deadline": "2026-12-17",
-      "days_left": 12,
+      "days_left": 11,
       "apply_url": "https://www.saso.gov.sa/ar/QualitySign/info/Pages/applying.aspx?navigateFromCurrent=true",
       "contact_email": null,
       "source_url": "https://www.jobzaty.com/blog/saso-coop-3694",
       "notes": "المدن غير محددة؛ رابط الهيئة منقول عن المصدر ولم يُفتح للتحقق",
       "notes_en": "Cities not stated; the SASO link is quoted from the source and was not opened",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-21",
@@ -290,14 +290,14 @@
       "eligibility_en": "Applied College students; duration 3 months and 1 week",
       "start_date": null,
       "deadline": "2026-12-19",
-      "days_left": 14,
+      "days_left": 13,
       "apply_url": "https://coop.kku.edu.sa/student-train/2510",
       "contact_email": "168545@asrg.moe.gov.sa",
       "source_url": "https://coop.kku.edu.sa/student-train/2510",
       "notes": "منصة جامعة الملك خالد تعرض التقديم متاحًا، لكن تواريخ التدريب المذكورة من 2025 (31/8–11/12/2025)؛ تأكد قبل النشر. اسم القرية مستنتج من اسم المدرسة",
       "notes_en": "The King Khalid University platform shows applications open, but the listed training dates are from 2025 (31/8–11/12/2025); confirm before publishing. Village name is inferred from the school name",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-01",
@@ -317,14 +317,14 @@
       "eligibility_en": "Saudi national, university student, advanced English, full-time availability, official co-op letter from the university, pass the interview",
       "start_date": "2026-11-26",
       "deadline": "2026-12-23",
-      "days_left": 18,
+      "days_left": 17,
       "apply_url": "https://itawteen.com/25916/",
       "contact_email": null,
       "source_url": "https://itawteen.com/25916/",
       "notes": "المصدر موقع تجميع إعلانات؛ تأكد من رابط التقديم الرسمي لدى GOSI قبل النشر",
       "notes_en": "Source is an aggregator; confirm the official GOSI application link before publishing",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-22",
@@ -344,14 +344,14 @@
       "eligibility_en": "Applied College students; duration 3 months and 1 week",
       "start_date": null,
       "deadline": "2026-12-25",
-      "days_left": 20,
+      "days_left": 19,
       "apply_url": "https://coop.kku.edu.sa/student-train/2838",
       "contact_email": null,
       "source_url": "https://coop.kku.edu.sa/student-train/2838",
       "notes": "تواريخ التدريب المذكورة من 2025 رغم أن التقديم متاح؛ البريد المنشور في الصفحة يبدو نطاقه خاطئًا فلم يُدرج",
       "notes_en": "Listed training dates are from 2025 although applications show open; the email on the page appears to have a mistyped domain, so it was left out",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-28",
@@ -371,14 +371,14 @@
       "eligibility_en": "Students aged 13+, solo or teams; all countries with standard exceptions",
       "start_date": "2026-11-01",
       "deadline": "2026-12-26",
-      "days_left": 21,
+      "days_left": 20,
       "apply_url": "https://genhacks-open.devpost.com/",
       "contact_email": null,
       "source_url": "https://genhacks-open.devpost.com/",
       "notes": "الإغلاق 26 ديسمبر 5 مساءً بتوقيت شرق أمريكا؛ جوائز تتجاوز 1,050 دولارًا كنديًا",
       "notes_en": "Closes 26 Dec 5 PM ET; over CAD 1,050 in cash prizes",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-03",
@@ -398,14 +398,14 @@
       "eligibility_en": "Bachelor graduates, Saudi national, full-time 5 days × 8 hours",
       "start_date": "2026-12-01",
       "deadline": "2026-12-30",
-      "days_left": 25,
+      "days_left": 24,
       "apply_url": "https://itawteen.com/26238/",
       "contact_email": null,
       "source_url": "https://itawteen.com/26238/",
       "notes": "مدة التدريب 6 أشهر",
       "notes_en": "6-month program",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-20",
@@ -425,14 +425,14 @@
       "eligibility_en": "Saudi national, accredited university or institute, co-op is a graduation requirement, GPA of at least 3.75/5 or 2.75/4",
       "start_date": null,
       "deadline": "2026-12-30",
-      "days_left": 25,
+      "days_left": 24,
       "apply_url": "https://www.linkedin.com/jobs/view/4492671877/",
       "contact_email": null,
       "source_url": "https://www.jobzaty.com/blog/sfda-nawat-coop-3683",
       "notes": "مصدر آخر يذكر 31 ديسمبر؛ اعتمدنا 30 ديسمبر (الأقرب)",
       "notes_en": "Another aggregator says 31 Dec; the earlier date, 30 Dec, is used",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-04",
@@ -452,14 +452,14 @@
       "eligibility_en": "Saudi final-year university students",
       "start_date": "2026-12-01",
       "deadline": "2026-12-31",
-      "days_left": 26,
+      "days_left": 25,
       "apply_url": "https://itawteen.com/26244/",
       "contact_email": null,
       "source_url": "https://itawteen.com/26244/",
       "notes": "",
       "notes_en": "",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-05",
@@ -479,14 +479,14 @@
       "eligibility_en": "University students, technical and administrative majors, 4–7 months",
       "start_date": null,
       "deadline": "2026-12-31",
-      "days_left": 26,
+      "days_left": 25,
       "apply_url": "https://wuzzif.com/jobs/elm-coop-training",
       "contact_email": null,
       "source_url": "https://wuzzif.com/jobs/elm-coop-training",
       "notes": "الإعلان منشور منذ فترة؛ تحقق من أن التقديم ما زال مفتوحًا",
       "notes_en": "Old listing; check the application is still open",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-06",
@@ -506,14 +506,14 @@
       "eligibility_en": "Bachelor students, GPA of at least 3.75/5 or 2.75/4, university letter",
       "start_date": null,
       "deadline": "2026-12-31",
-      "days_left": 26,
+      "days_left": 25,
       "apply_url": "https://tawzeefksa.com/jobs/saudi-group-training-program",
       "contact_email": null,
       "source_url": "https://tawzeefksa.com/jobs/saudi-group-training-program",
       "notes": "",
       "notes_en": "",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-07",
@@ -533,14 +533,14 @@
       "eligibility_en": "University students in technical, administrative and engineering majors, official university letter",
       "start_date": null,
       "deadline": "2026-12-31",
-      "days_left": 26,
+      "days_left": 25,
       "apply_url": "https://wuzzif.com/jobs/aecl-coop-training",
       "contact_email": null,
       "source_url": "https://wuzzif.com/jobs/aecl-coop-training",
       "notes": "تواريخ الإعلان متضاربة (نتائج مذكورة في مايو 2026)؛ يحتاج تحققًا قبل النشر",
       "notes_en": "Conflicting dates in the listing (results mentioned in May 2026); verify before publishing",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-18",
@@ -560,14 +560,14 @@
       "eligibility_en": "Saudi national, diploma or bachelor student at an accredited Saudi university or college with a co-op requirement; 16 majors",
       "start_date": "2026-11-25",
       "deadline": "2026-12-31",
-      "days_left": 26,
+      "days_left": 25,
       "apply_url": "https://career.alinma.com/en/public/jobs",
       "contact_email": null,
       "source_url": "https://www.jobzaty.com/blog/alinma-coop-2027-3690",
       "notes": "المدن غير محددة في المصدر؛ اختر إعلان التدريب التعاوني في بوابة التوظيف",
       "notes_en": "Cities not stated in the source; pick the co-op listing on the careers portal",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-29",
@@ -587,14 +587,14 @@
       "eligibility_en": "Students; rules say ages 13+ while the overview says all ages",
       "start_date": null,
       "deadline": "2027-01-02",
-      "days_left": 28,
+      "days_left": 27,
       "apply_url": "https://innovart2027.devpost.com/",
       "contact_email": null,
       "source_url": "https://innovart2027.devpost.com/",
       "notes": "العروض 3 يناير 2027 عبر Zoom؛ تحقق من شرط العمر",
       "notes_en": "Presentations 3 Jan 2027 on Zoom; check the age rule",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-30",
@@ -614,14 +614,14 @@
       "eligibility_en": "Above the age of majority, solo or teams; listed as students only but also invites developers and designers",
       "start_date": "2027-01-15",
       "deadline": "2027-01-15",
-      "days_left": 41,
+      "days_left": 40,
       "apply_url": "https://code-for-humanity.devpost.com/",
       "contact_email": null,
       "source_url": "https://code-for-humanity.devpost.com/",
       "notes": "مواعيد الفتح والإغلاق في الصفحة متضاربة (كلاهما 15 يناير)؛ الجوائز غير نقدية",
       "notes_en": "Opening and closing times on the page look inconsistent (both 15 Jan); non-cash prizes",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-31",
@@ -641,14 +641,14 @@
       "eligibility_en": "High school and college students; free",
       "start_date": "2026-12-14",
       "deadline": "2027-01-17",
-      "days_left": 43,
+      "days_left": 42,
       "apply_url": "https://www.syntaxhacks.org/",
       "contact_email": null,
       "source_url": "https://www.syntaxhacks.org/",
       "notes": "17 يناير هو نهاية فترة الفعالية ولم يُذكر موعد تسليم مستقل",
       "notes_en": "17 Jan is the end of the event window; no separate submission deadline is listed",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-13",
@@ -668,14 +668,14 @@
       "eligibility_en": "Students aged 13+, beginners welcome, free",
       "start_date": "2026-12-19",
       "deadline": "2027-01-18",
-      "days_left": 44,
+      "days_left": 43,
       "apply_url": "https://cosmohacks.devpost.com/",
       "contact_email": null,
       "source_url": "https://cosmohacks.devpost.com/",
       "notes": "التسجيل مفتوح حتى موعد التسليم",
       "notes_en": "Registration open until the submission deadline",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-32",
@@ -695,14 +695,14 @@
       "eligibility_en": "High school students aged 13–18, teams of 2–4; guardian consent under 18",
       "start_date": null,
       "deadline": "2027-01-31",
-      "days_left": 57,
+      "days_left": 56,
       "apply_url": "https://hackout-branchout.devpost.com/",
       "contact_email": null,
       "source_url": "https://hackout-branchout.devpost.com/",
       "notes": "يلزم أن يعبئ كل عضو نموذج تسجيل BranchOut للتأهل للجوائز؛ مجموع الجوائز 3,000 دولار",
       "notes_en": "Each member must complete the BranchOut! form to be prize-eligible; $3,000 prizes",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "online-08",
@@ -729,7 +729,7 @@
       "notes": "مجاني، تعلم ذاتي؛ الإعلان من فبراير 2026 ولا يوجد موعد إغلاق معلن؛ تحقق من الحالة في موقع مسك",
       "notes_en": "Free, self-paced; listing is from Feb 2026 with no stated closing date; check status on Misk",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "online-09",
@@ -756,7 +756,7 @@
       "notes": "الإعلان قديم نسبيًا (2026)؛ تحقق من الدفعة الحالية",
       "notes_en": "Older announcement; check the current cohort",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "online-10",
@@ -783,7 +783,7 @@
       "notes": "مفتوح دائمًا بدون موعد نهائي؛ الرابط مقال يذكره وليس موقع Forage نفسه",
       "notes_en": "Always open, no deadline; link is an article about it, not the Forage site",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-11",
@@ -810,7 +810,7 @@
       "notes": "فعالية 14–17 ديسمبر 2026؛ التسجيل بدأ 27 نوفمبر ولم أجد موعد إغلاقه؛ التحقق مطلوب",
       "notes_en": "Event 14–17 Dec 2026; registration opened 27 Nov, closing date not found; verify",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "coop-17",
@@ -837,7 +837,7 @@
       "notes": "لا يوجد موعد إغلاق معلن (نُشر 29 نوفمبر 2026)؛ التقديم عبر بوابة وظائف الهيئة المشار إليها في المصدر؛ المقاعد في العلا والرياض",
       "notes_en": "No closing date stated (published 29 Nov 2026); apply through the Commission career portal linked in the source; places in AlUla and Riyadh",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "hackathon-24",
@@ -864,7 +864,7 @@
       "notes": "الفعالية 14–16 ديسمبر؛ لم يُذكر موعد إغلاق التسجيل ولا شروط الأهلية، تحقق أن التسجيل مفتوح",
       "notes_en": "Event 14–16 Dec; no registration deadline or formal eligibility stated, check registration is still open",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "online-33",
@@ -891,7 +891,7 @@
       "notes": "برنامج مدفوع مدته سنة؛ لم يُذكر موعد إغلاق التسجيل",
       "notes_en": "Paid one-year program; no registration deadline stated",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
     },
     {
       "id": "online-34",
@@ -918,7 +918,34 @@
       "notes": "دورة مدفوعة؛ لم يُذكر موعد إغلاق التسجيل",
       "notes_en": "Paid course; no registration deadline stated",
       "verified_official_link": false,
-      "updated_at": "2026-12-05"
+      "updated_at": "2026-12-06"
+    },
+    {
+      "id": "coop-35",
+      "type": "coop",
+      "status": "verify",
+      "title_ar": "برنامج التدريب التعاوني 2027 (الدفعة الأولى) – ياسرف",
+      "title_en": "Co-op Program 2027 (First Batch) – Yasref",
+      "org": "شركة ياسرف",
+      "org_en": "Yasref",
+      "mode": "in_person",
+      "region": "national",
+      "city": null,
+      "locality_type": "national",
+      "location": "غير محدد في المصدر",
+      "location_en": "Not specified in the source",
+      "eligibility": "طلاب سعوديون يشترط تخصصهم التدريب التعاوني للتخرج، لم يتخرجوا بعد؛ معدل لا يقل عن 2.8/4 أو 3.5/5 للتخصصات غير التقنية و2.6/4 أو 3.3/5 للتقنية؛ إلزام بإتمام مدة التدريب كاملة؛ المرفقات: صورة الهوية وكشف الدرجات وخطاب الجامعة",
+      "eligibility_en": "Saudi students whose major requires co-op for graduation and who have not yet graduated; minimum GPA 2.8/4 or 3.5/5 (non-technical), 2.6/4 or 3.3/5 (technical); must complete the full training period; documents: national ID copy, transcript, university letter",
+      "start_date": null,
+      "deadline": null,
+      "days_left": null,
+      "apply_url": "https://careers.yasref.com/job/COOP-Trainee/206-en_US/",
+      "contact_email": null,
+      "source_url": "https://www.sauditawdhef.com/2026/11/2027_01271207840.html",
+      "notes": "المصدر موقع تجميع (نُشر 19 نوفمبر 2026)؛ لم يُذكر موعد إغلاق ولا مواقع التدريب؛ رابط التقديم هو صفحة وظائف ياسرف لكن لم يُتحقق منه مباشرة، يجب التأكد من فتح التقديم",
+      "notes_en": "Aggregator source (posted 19 Nov 2026); no closing date or training locations stated; apply link points to Yasref's careers page but could not be opened directly, so confirm applications are still open",
+      "verified_official_link": false,
+      "updated_at": "2026-12-06"
     }
   ]
 }
